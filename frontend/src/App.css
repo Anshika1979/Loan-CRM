@@ -1,0 +1,668 @@
+/* GLOBAL */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #e3eafb;
+  font-family: Arial, sans-serif;
+  color: #1e293b;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* NAVBAR */
+
+.navbar {
+  min-height: 65px;
+  background-color: #072553 !important;
+}
+
+.navbar-brand {
+  font-size: 23px;
+  letter-spacing: 0.3px;
+}
+
+/* AUTHENTICATION */
+
+.auth-wrapper {
+  min-height: calc(100vh - 65px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 15px;
+  background: #f1f5fb;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+}
+
+.auth-card h2 {
+  color: #12346b;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.auth-card p {
+  color: #718096;
+  margin-bottom: 25px;
+}
+
+.auth-card label,
+.form-container label {
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+/* FORMS */
+
+.form-container {
+  max-width: 850px;
+  margin: auto;
+  padding: 35px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.form-container h2 {
+  color: #12346b;
+  font-weight: 700;
+}
+
+.form-control,
+.form-select {
+  min-height: 43px;
+  border-radius: 7px;
+}
+
+textarea.form-control {
+  min-height: 90px;
+}
+
+.document-row {
+  background: #f5f8fc;
+  border: 1px solid #e1e7f0;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.document-display {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* BUTTONS */
+
+.btn-primary {
+  background: #17458a;
+  border-color: #17458a;
+}
+
+.btn-primary:hover {
+  background: #0e3065;
+  border-color: #0e3065;
+}
+
+.btn {
+  border-radius: 7px;
+}
+
+/* CUSTOMER DASHBOARD */
+
+.stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  border-left: 4px solid #17458a;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+  height: 100%;
+}
+
+.stat-card h6 {
+  color: #64748b;
+}
+
+.stat-card h2 {
+  color: #12346b;
+  font-weight: 700;
+  margin-top: 15px;
+}
+
+.quick-actions {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* APPLICATION CARDS */
+
+.application-card,
+.details-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+.application-card h5 {
+  color: #12346b;
+  font-weight: 700;
+}
+
+.application-card h4 {
+  color: #17458a;
+  font-weight: 700;
+}
+
+/* STATUS LABELS */
+
+.status {
+  display: inline-block;
+  padding: 5px 11px;
+  border-radius: 20px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.status.pending {
+  background: #f6e4a8;
+  color: #856404;
+}
+
+.status.under-review {
+  background: #7face7;
+  color: #1e40af;
+}
+
+.status.approved {
+  background: #7feda6;
+  color: #166534;
+}
+
+.status.rejected {
+  background: #f0a9a9;
+  color: #991b1b;
+}
+
+/* ADMIN DASHBOARD */
+
+.admin-container {
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+.admin-stat-card {
+  background: white;
+  padding: 24px;
+  border-radius: 15px;
+  min-height: 120px;
+  border-left: 6px solid #1c3355;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+.admin-stat-card p {
+  color: #2c323c;
+  margin-bottom: 10px;
+}
+
+.admin-stat-card h2 {
+  font-weight: 700;
+  color: #12346b;
+}
+
+.admin-stat-card.green {
+  border-left-color: #16a34a;
+}
+
+.admin-stat-card.red {
+  border-left-color: #dc2626;
+}
+
+.admin-stat-card.orange {
+  border-left-color: #f59e0b;
+}
+
+.admin-stat-card.purple {
+  border-left-color: #9333ea;
+}
+
+.admin-stat-card.blue {
+  border-left-color: #2563eb;
+}
+
+.admin-table-container {
+  background: rgb(33, 33, 82);
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+.admin-table-container h4 {
+  color: #d9e3f4;
+  font-weight: 700;
+}
+
+/* TABLES */
+
+.table {
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.table thead th {
+  background: #93c0f8;
+  color: #12346b;
+  padding: 14px;
+}
+
+.table td {
+  padding: 13px;
+  color: black;
+  background: #c7daf7;
+}
+.table td:hover{
+background-color: #acc9f4;
+}
+
+/* HISTORY */
+
+.history-item {
+  border-left: 3px solid #17458a;
+  padding: 8px 15px;
+  margin-bottom: 12px;
+  background: #f7f9fc;
+  border-radius: 4px;
+}
+
+.history-item strong {
+  color: #17458a;
+}
+
+.history-item p {
+  margin: 5px 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 12px !important;
+  }
+
+  .navbar-brand {
+    font-size: 20px;
+  }
+
+  .navbar > div {
+    gap: 8px !important;
+  }
+
+  .auth-card {
+    padding: 25px 20px;
+  }
+
+  .form-container {
+    padding: 22px 16px;
+  }
+
+  .admin-container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .admin-table-container {
+    padding: 15px;
+  }
+
+  .quick-actions {
+    flex-direction: column;
+  }
+
+  .quick-actions .btn {
+    width: 100%;
+  }
+
+  .document-display {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+
+/* =========================================
+   BANKING LOAN CRM - RESPONSIVE DESIGN
+   Desktop, Tablets and Smartphones
+========================================= */
+
+/* General responsive settings */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.container,
+.admin-container,
+.form-container {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* =========================================
+   TABLET RESPONSIVE DESIGN
+   Screen width: 769px - 1024px
+========================================= */
+
+@media screen and (max-width: 1024px) {
+
+  .admin-container {
+    padding: 20px;
+  }
+
+  .admin-stat-card {
+    min-width: 0;
+  }
+
+  .stat-card {
+    padding: 18px;
+  }
+
+  .form-container {
+    max-width: 90%;
+    margin: auto;
+  }
+
+  .auth-card {
+    width: 85%;
+    max-width: 500px;
+  }
+
+  .quick-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .admin-table-container {
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .table {
+    min-width: 650px;
+  }
+
+  .details-card {
+    padding: 20px;
+  }
+}
+
+/* =========================================
+   SMALL TABLETS AND LARGE PHONES
+   Screen width: 768px and below
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+  body {
+    font-size: 14px;
+  }
+
+  /* Navbar */
+  .navbar {
+    padding: 10px 15px;
+  }
+
+  .navbar-brand {
+    font-size: 20px;
+  }
+
+  .navbar-nav {
+    gap: 8px;
+    padding: 12px 0;
+  }
+
+  .navbar-nav .nav-link {
+    padding: 8px 5px;
+  }
+
+  /* Authentication pages */
+  .auth-wrapper {
+    min-height: 100vh;
+    padding: 20px 15px;
+  }
+
+  .auth-card {
+    width: 100%;
+    max-width: 450px;
+    padding: 25px 20px;
+    margin: auto;
+  }
+
+  /* Forms */
+  .form-container {
+    width: 100%;
+    max-width: 100%;
+    padding: 20px 15px;
+  }
+
+  .form-control,
+  .form-select {
+    width: 100%;
+    font-size: 16px;
+    min-height: 44px;
+  }
+
+  .document-row {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+  }
+
+  /* Customer dashboard */
+  .stat-card {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  .quick-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .quick-actions .btn {
+    width: 100%;
+  }
+
+  .application-card {
+    width: 100%;
+    padding: 18px;
+    margin-bottom: 15px;
+  }
+
+  /* Admin dashboard */
+  .admin-container {
+    padding: 15px;
+  }
+
+  .admin-stat-card {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 18px;
+  }
+
+  .admin-table-container {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .table {
+    min-width: 650px;
+    white-space: nowrap;
+  }
+
+  /* Details and history */
+  .details-card {
+    width: 100%;
+    padding: 18px;
+  }
+
+  .document-display {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .history-item {
+    padding: 15px;
+    margin-bottom: 12px;
+  }
+
+  /* Buttons */
+  .btn {
+    min-height: 42px;
+  }
+
+  .btn-primary {
+    max-width: 100%;
+  }
+
+  /* Headings */
+  h1 {
+    font-size: 26px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  h3 {
+    font-size: 19px;
+  }
+}
+
+/* =========================================
+   SMARTPHONE RESPONSIVE DESIGN
+   Screen width: 480px and below
+========================================= */
+
+@media screen and (max-width: 480px) {
+
+  body {
+    font-size: 13px;
+  }
+
+  .navbar {
+    padding: 8px 10px;
+  }
+
+  .navbar-brand {
+    font-size: 17px;
+  }
+
+  .auth-wrapper {
+    padding: 15px 10px;
+  }
+
+  .auth-card {
+    padding: 20px 15px;
+    border-radius: 10px;
+  }
+
+  .form-container {
+    padding: 15px 10px;
+  }
+
+  .form-container h2 {
+    font-size: 21px;
+  }
+
+  .form-control,
+  .form-select {
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  .stat-card,
+  .admin-stat-card {
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  .application-card,
+  .details-card {
+    padding: 15px;
+  }
+
+  .admin-container {
+    padding: 10px;
+  }
+
+  .admin-table-container {
+    margin: 0;
+    border-radius: 8px;
+  }
+
+  .table {
+    min-width: 600px;
+    font-size: 12px;
+  }
+
+  .history-item {
+    padding: 12px;
+  }
+
+  .document-display {
+    overflow-wrap: anywhere;
+  }
+
+  .btn {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+
+  .status {
+    display: inline-block;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  h1 {
+    font-size: 23px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  h3 {
+    font-size: 17px;
+  }
+}
