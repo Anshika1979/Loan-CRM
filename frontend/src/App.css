@@ -1,5 +1,5 @@
 /* =========================================
-   GLOBAL
+   GLOBAL STYLING
 ========================================= */
 
 * {
@@ -9,7 +9,6 @@
 html,
 body {
   width: 100%;
-  min-height: 100%;
   margin: 0;
   padding: 0;
   overflow-x: hidden;
@@ -31,19 +30,72 @@ img {
 }
 
 /* =========================================
-   NAVBAR
+   NAVBAR - MODERN BANKING DESIGN
 ========================================= */
 
 .navbar {
   min-height: 65px;
-  background-color: #072553 !important;
-  padding: 10px 20px;
+  padding: 8px 0 !important;
+  background: #072553 !important;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+  position: relative;
+  z-index: 1000;
+}
+
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 
 .navbar-brand {
   font-size: 23px;
+  font-weight: 700;
   letter-spacing: 0.3px;
-  font-weight: 600;
+  color: #ffffff !important;
+  margin: 0;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.navbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.navbar-nav .nav-link {
+  color: #ffffff !important;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 9px 12px !important;
+  margin: 0;
+  border-radius: 6px;
+  transition: all 0.25s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus {
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff !important;
+}
+
+/* Hamburger button */
+
+.navbar-toggler {
+  border: 1px solid rgba(255, 255, 255, 0.4) !important;
+  padding: 5px 8px;
+  border-radius: 6px;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none !important;
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0) invert(1);
 }
 
 /* =========================================
@@ -55,14 +107,14 @@ img {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 30px 15px;
+  padding: 35px 15px;
   background: #f1f5fb;
 }
 
 .auth-card {
   width: 100%;
   max-width: 440px;
-  background: #fff;
+  background: #ffffff;
   padding: 35px;
   border-radius: 12px;
   box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
@@ -76,7 +128,7 @@ img {
 
 .auth-card p {
   color: #718096;
-  margin-bottom: 20px;
+  margin-bottom: 25px;
 }
 
 .auth-card label,
@@ -93,8 +145,8 @@ img {
   width: 100%;
   max-width: 850px;
   margin: auto;
-  padding: 30px;
-  background: #fff;
+  padding: 35px;
+  background: white;
   border-radius: 12px;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
 }
@@ -134,10 +186,6 @@ textarea.form-control {
    BUTTONS
 ========================================= */
 
-.btn {
-  border-radius: 7px;
-}
-
 .btn-primary {
   background: #17458a;
   border-color: #17458a;
@@ -148,12 +196,16 @@ textarea.form-control {
   border-color: #0e3065;
 }
 
+.btn {
+  border-radius: 7px;
+}
+
 /* =========================================
    CUSTOMER DASHBOARD
 ========================================= */
 
 .stat-card {
-  background: #fff;
+  background: white;
   padding: 25px;
   border-radius: 10px;
   border-left: 4px solid #17458a;
@@ -183,7 +235,7 @@ textarea.form-control {
 
 .application-card,
 .details-card {
-  background: #fff;
+  background: white;
   padding: 25px;
   border-radius: 10px;
   box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
@@ -207,27 +259,27 @@ textarea.form-control {
   display: inline-block;
   padding: 5px 11px;
   border-radius: 20px;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 700;
 }
 
 .status.pending {
-  background: #fef3c7;
+  background: #f6e4a8;
   color: #856404;
 }
 
 .status.under-review {
-  background: #dbeafe;
+  background: #7face7;
   color: #1e40af;
 }
 
 .status.approved {
-  background: #dcfce7;
+  background: #7feda6;
   color: #166534;
 }
 
 .status.rejected {
-  background: #fee2e2;
+  background: #f0a9a9;
   color: #991b1b;
 }
 
@@ -241,16 +293,16 @@ textarea.form-control {
 }
 
 .admin-stat-card {
-  background: #fff;
+  background: white;
   padding: 24px;
   border-radius: 15px;
   min-height: 120px;
-  border-left: 5px solid #1c3355;
+  border-left: 6px solid #1c3355;
   box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
 }
 
 .admin-stat-card p {
-  color: #475569;
+  color: #2c323c;
   margin-bottom: 10px;
 }
 
@@ -279,12 +331,8 @@ textarea.form-control {
   border-left-color: #2563eb;
 }
 
-/* =========================================
-   ADMIN TABLE
-========================================= */
-
 .admin-table-container {
-  background: #212152;
+  background: rgb(33, 33, 82);
   padding: 25px;
   border-radius: 10px;
   box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
@@ -295,10 +343,9 @@ textarea.form-control {
   font-weight: 700;
 }
 
-.admin-table-container {
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-}
+/* =========================================
+   TABLES
+========================================= */
 
 .table {
   vertical-align: middle;
@@ -313,7 +360,7 @@ textarea.form-control {
 
 .table td {
   padding: 13px;
-  color: #000;
+  color: black;
   background: #c7daf7;
 }
 
@@ -342,28 +389,46 @@ textarea.form-control {
 }
 
 /* =========================================
-   TABLET RESPONSIVE
-   769px - 1024px
+   TABLET RESPONSIVENESS
 ========================================= */
 
-@media (max-width: 1024px) {
+@media screen and (max-width: 1024px) {
 
   .admin-container {
-    padding-left: 20px;
-    padding-right: 20px;
+    padding: 20px;
   }
 
-  .stat-card,
   .admin-stat-card {
+    min-width: 0;
+  }
+
+  .stat-card {
     padding: 18px;
   }
 
   .form-container {
-    max-width: 95%;
+    max-width: 90%;
+    margin: auto;
+  }
+
+  .auth-card {
+    width: 85%;
+    max-width: 500px;
+  }
+
+  .quick-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
   }
 
   .admin-table-container {
-    padding: 18px;
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .table {
+    min-width: 650px;
   }
 
   .details-card {
@@ -372,50 +437,83 @@ textarea.form-control {
 }
 
 /* =========================================
-   MOBILE RESPONSIVE
-   481px - 768px
+   MOBILE NAVBAR
+   Tablets and smartphones
 ========================================= */
 
-@media (max-width: 768px) {
+@media screen and (max-width: 991px) {
+
+  .navbar {
+    min-height: 56px;
+    padding: 7px 0 !important;
+  }
+
+  .navbar .container {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .navbar-brand {
+    font-size: 20px;
+  }
+
+  .navbar-toggler {
+    padding: 4px 7px;
+    margin: 0;
+  }
+
+  .navbar-collapse {
+    margin-top: 8px;
+    padding: 7px 0 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .navbar-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+    padding: 0;
+    margin: 0;
+  }
+
+  .navbar-nav .nav-item {
+    margin: 0;
+    padding: 0;
+  }
+
+  .navbar-nav .nav-link {
+    display: block;
+    width: 100%;
+    padding: 9px 10px !important;
+    margin: 0;
+    font-size: 14px;
+    border-radius: 5px;
+  }
+}
+
+/* =========================================
+   SMALL TABLETS AND MOBILE
+========================================= */
+
+@media screen and (max-width: 768px) {
 
   body {
     font-size: 14px;
   }
 
-  /* Navbar */
-
-  .navbar {
-    min-height: 55px;
-    padding: 7px 12px;
-  }
-
-  .navbar-brand {
-    font-size: 19px;
-  }
-
-  .navbar-nav {
-    gap: 4px;
-    padding: 5px 0;
-  }
-
-  .navbar-nav .nav-link {
-    padding: 7px 5px;
-  }
-
   /* Authentication */
 
   .auth-wrapper {
-    min-height: calc(100vh - 55px);
-    padding: 15px 10px;
+    min-height: calc(100vh - 56px);
+    padding: 20px 15px;
   }
 
   .auth-card {
-    max-width: 430px;
-    padding: 22px 18px;
-  }
-
-  .auth-card p {
-    margin-bottom: 15px;
+    width: 100%;
+    max-width: 450px;
+    padding: 25px 20px;
+    margin: auto;
   }
 
   /* Forms */
@@ -423,91 +521,94 @@ textarea.form-control {
   .form-container {
     width: 100%;
     max-width: 100%;
-    padding: 18px 14px;
-    margin: 0;
+    padding: 20px 15px;
   }
 
   .form-control,
   .form-select {
     width: 100%;
-    min-height: 42px;
     font-size: 16px;
+    min-height: 44px;
   }
 
   .document-row {
-    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
   }
 
   /* Customer dashboard */
 
   .stat-card {
-    padding: 16px;
-    margin-bottom: 10px;
-  }
-
-  .stat-card h2 {
-    margin-top: 8px;
+    width: 100%;
+    margin-bottom: 15px;
   }
 
   .quick-actions {
-    gap: 8px;
+    flex-direction: column;
+    align-items: stretch;
   }
 
-  .application-card,
-  .details-card {
-    padding: 16px;
-    margin-bottom: 10px;
+  .quick-actions .btn {
+    width: 100%;
+  }
+
+  .application-card {
+    width: 100%;
+    padding: 18px;
+    margin-bottom: 15px;
   }
 
   /* Admin dashboard */
 
   .admin-container {
-    padding: 12px;
+    padding: 15px;
   }
 
   .admin-stat-card {
-    min-height: auto;
-    padding: 15px;
-    margin-bottom: 10px;
-  }
-
-  .admin-stat-card h2 {
-    margin-bottom: 0;
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 18px;
   }
 
   .admin-table-container {
-    padding: 12px;
-    border-radius: 8px;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
   }
 
   .table {
-    min-width: 620px;
-    font-size: 13px;
+    min-width: 650px;
+    white-space: nowrap;
   }
 
-  .table thead th,
-  .table td {
-    padding: 10px;
-  }
+  /* Details and history */
 
-  /* History and documents */
-
-  .history-item {
-    padding: 10px;
-    margin-bottom: 8px;
+  .details-card {
+    width: 100%;
+    padding: 18px;
   }
 
   .document-display {
+    display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    gap: 7px;
-    padding: 9px;
+    gap: 10px;
+  }
+
+  .history-item {
+    padding: 15px;
+    margin-bottom: 12px;
   }
 
   /* Buttons */
 
   .btn {
-    min-height: 40px;
+    min-height: 42px;
+  }
+
+  .btn-primary {
+    max-width: 100%;
   }
 
   /* Headings */
@@ -526,189 +627,145 @@ textarea.form-control {
 }
 
 /* =========================================
-   SMALL SMARTPHONES
-   480px and below
+   SMARTPHONE RESPONSIVENESS
 ========================================= */
 
-@media (max-width: 480px) {
+@media screen and (max-width: 480px) {
 
   body {
-    font-size: 14px;
+    font-size: 13px;
   }
 
-  /* Navbar */
+  /* Compact navbar */
 
   .navbar {
-    min-height: 50px;
-    padding: 6px 10px;
+    min-height: 52px;
+    padding: 6px 0 !important;
+  }
+
+  .navbar .container {
+    padding-left: 12px;
+    padding-right: 12px;
   }
 
   .navbar-brand {
-    font-size: 17px;
+    font-size: 18px;
+    letter-spacing: 0;
+  }
+
+  .navbar-toggler {
+    padding: 3px 6px;
+    border-radius: 5px;
+  }
+
+  .navbar-collapse {
+    margin-top: 7px;
+    padding-top: 6px;
   }
 
   .navbar-nav {
-    padding: 3px 0;
+    gap: 1px;
+  }
+
+  .navbar-nav .nav-link {
+    font-size: 13px;
+    padding: 8px 9px !important;
   }
 
   /* Authentication */
 
   .auth-wrapper {
-    padding: 10px;
+    min-height: calc(100vh - 52px);
+    padding: 15px 10px;
   }
 
   .auth-card {
-    padding: 18px 14px;
-    border-radius: 9px;
-  }
-
-  .auth-card h2 {
-    font-size: 21px;
+    padding: 20px 15px;
+    border-radius: 10px;
   }
 
   /* Forms */
 
   .form-container {
-    padding: 13px 10px;
-    border-radius: 9px;
+    padding: 15px 10px;
   }
 
   .form-container h2 {
-    font-size: 20px;
-  }
-
-  .form-container label {
-    margin-bottom: 5px;
+    font-size: 21px;
   }
 
   .form-control,
   .form-select {
-    padding: 9px 10px;
+    font-size: 16px;
+    padding: 10px;
   }
 
-  textarea.form-control {
-    min-height: 75px;
-  }
+  /* Dashboards */
 
-  .document-row {
-    padding: 9px;
-  }
-
-  /* Customer dashboard */
-
-  .stat-card {
-    padding: 13px;
-    border-radius: 8px;
-    margin-bottom: 8px;
-  }
-
-  .stat-card h2 {
-    font-size: 21px;
-  }
-
-  .quick-actions {
-    flex-direction: column;
-    gap: 7px;
-  }
-
-  .quick-actions .btn {
-    width: 100%;
-    margin: 0;
+  .stat-card,
+  .admin-stat-card {
+    padding: 15px;
+    border-radius: 10px;
   }
 
   .application-card,
   .details-card {
-    padding: 13px;
-    border-radius: 8px;
+    padding: 15px;
   }
-
-  /* Admin dashboard */
 
   .admin-container {
-    padding: 8px;
-  }
-
-  .admin-stat-card {
-    padding: 12px;
-    border-radius: 8px;
-    margin-bottom: 8px;
-  }
-
-  .admin-stat-card h2 {
-    font-size: 21px;
-  }
-
-  .admin-stat-card p {
-    margin-bottom: 5px;
+    padding: 10px;
   }
 
   .admin-table-container {
-    padding: 9px;
     margin: 0;
+    padding: 12px;
+    border-radius: 8px;
   }
 
-  .admin-table-container h4 {
-    font-size: 17px;
-  }
+  /* Tables */
 
   .table {
     min-width: 600px;
     font-size: 12px;
   }
 
-  .table thead th,
-  .table td {
-    padding: 8px;
-  }
-
   /* History */
 
   .history-item {
-    padding: 9px;
-    margin-bottom: 7px;
+    padding: 12px;
   }
 
-  /* Documents */
-
   .document-display {
-    padding: 8px;
-    gap: 5px;
     overflow-wrap: anywhere;
   }
 
   /* Buttons */
 
   .btn {
-    min-height: 38px;
-    font-size: 14px;
+    width: 100%;
+    margin-bottom: 8px;
   }
 
   /* Status */
 
   .status {
-    font-size: 12px;
-    padding: 4px 8px;
+    display: inline-block;
+    max-width: 100%;
+    overflow-wrap: anywhere;
   }
 
   /* Headings */
 
   h1 {
-    font-size: 22px;
+    font-size: 23px;
   }
 
   h2 {
-    font-size: 19px;
+    font-size: 20px;
   }
 
   h3 {
     font-size: 17px;
-  }
-
-  h4 {
-    font-size: 16px;
-  }
-
-  h5 {
-    font-size: 15px;
   }
 }
