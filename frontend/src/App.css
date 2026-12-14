@@ -49,7 +49,7 @@ img {
 }
 
 .navbar-brand {
-  font-size: 23px;
+  font-size: 40px;
   font-weight: 700;
   letter-spacing: 0.3px;
   color: #ffffff !important;
@@ -116,7 +116,7 @@ img {
   justify-content: center;
   align-items: center;
   padding: 35px 15px;
-  background: #f1f5fb;
+  background: #142946;
 }
 
 .auth-card {
@@ -462,7 +462,7 @@ textarea.form-control {
   }
 
   .navbar-brand {
-    font-size: 20px;
+    font-size: 30px;
   }
 
   .navbar-toggler {
@@ -664,7 +664,7 @@ textarea.form-control {
   }
 
   .navbar-brand {
-    font-size: 18px;
+    font-size: 30px;
     letter-spacing: 0;
   }
 
