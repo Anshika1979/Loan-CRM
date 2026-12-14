@@ -485,7 +485,7 @@ textarea.form-control {
   .navbar-nav .nav-link {
     display: block;
     width: 100%;
-    padding: 9px 10px !important;
+    padding: 5px 6px !important;
     margin: 0;
     font-size: 14px;
     border-radius: 5px;
@@ -507,6 +507,7 @@ textarea.form-control {
   .auth-wrapper {
     min-height: calc(100vh - 56px);
     padding: 20px 15px;
+    background: gray;
   }
 
   .auth-card {
@@ -514,6 +515,7 @@ textarea.form-control {
     max-width: 450px;
     padding: 25px 20px;
     margin: auto;
+    border-radius: 20px;
   }
 
   /* Forms */
@@ -639,7 +641,7 @@ textarea.form-control {
   /* Compact navbar */
 
   .navbar {
-    min-height: 52px;
+    min-height: 29px;
     padding: 6px 0 !important;
   }
 
@@ -677,11 +679,12 @@ textarea.form-control {
   .auth-wrapper {
     min-height: calc(90px - 52px);
     padding: 15px 10px;
+    background: gray;
   }
 
   .auth-card {
     padding: 50px 15px;
-    border-radius: 10px;
+    border-radius: 20px;
   }
 
   /* Forms */
