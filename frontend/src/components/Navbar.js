@@ -14,7 +14,7 @@ const Navbar = () => {
   return (
     <nav className="navbar navbar-expand-lg navbar-dark bg-primary px-4">
       <Link className="navbar-brand fw-bold" to="/">
-        BankLoan CRM
+        BankLoan <br/> CRM
       </Link>
 
       <div className="ms-auto d-flex align-items-center gap-3 flex-wrap">
