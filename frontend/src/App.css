@@ -675,12 +675,12 @@ textarea.form-control {
   /* Authentication */
 
   .auth-wrapper {
-    min-height: calc(100vh - 52px);
+    min-height: calc(90px - 52px);
     padding: 15px 10px;
   }
 
   .auth-card {
-    padding: 20px 15px;
+    padding: 50px 15px;
     border-radius: 10px;
   }
 
