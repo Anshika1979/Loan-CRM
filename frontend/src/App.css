@@ -520,7 +520,7 @@ textarea.form-control {
   .auth-wrapper {
     min-height: calc(100vh - 56px);
     padding: 20px 15px;
-    background: #f1f5fb;
+    background: #0b254d;
   }
 
   .auth-card {
@@ -688,7 +688,7 @@ textarea.form-control {
   .auth-wrapper {
     min-height: calc(100vh - 56px);
     padding: 15px 10px;
-    background: #f1f5fb;
+    background: #0b254d;
   }
 
   .auth-card {
