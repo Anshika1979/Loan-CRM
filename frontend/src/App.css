@@ -1,5 +1,5 @@
 /* =========================================
-   BANKING LOAN CRM - GLOBAL STYLING
+   GLOBAL
 ========================================= */
 
 * {
@@ -19,7 +19,6 @@ body {
   background: #e3eafb;
   font-family: Arial, sans-serif;
   color: #1e293b;
-  font-size: 15px;
 }
 
 a {
@@ -37,23 +36,14 @@ img {
 
 .navbar {
   min-height: 65px;
-  padding: 10px 20px;
   background-color: #072553 !important;
+  padding: 10px 20px;
 }
 
 .navbar-brand {
   font-size: 23px;
-  font-weight: 700;
   letter-spacing: 0.3px;
-}
-
-.navbar-nav {
-  align-items: center;
-  gap: 8px;
-}
-
-.navbar-nav .nav-link {
-  padding: 8px 12px;
+  font-weight: 600;
 }
 
 /* =========================================
@@ -65,14 +55,14 @@ img {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 25px 15px;
+  padding: 30px 15px;
   background: #f1f5fb;
 }
 
 .auth-card {
   width: 100%;
   max-width: 440px;
-  background: #ffffff;
+  background: #fff;
   padding: 35px;
   border-radius: 12px;
   box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
@@ -86,7 +76,7 @@ img {
 
 .auth-card p {
   color: #718096;
-  margin-bottom: 22px;
+  margin-bottom: 20px;
 }
 
 .auth-card label,
@@ -102,9 +92,9 @@ img {
 .form-container {
   width: 100%;
   max-width: 850px;
-  margin: 20px auto;
+  margin: auto;
   padding: 30px;
-  background: #ffffff;
+  background: #fff;
   border-radius: 12px;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
 }
@@ -112,19 +102,16 @@ img {
 .form-container h2 {
   color: #12346b;
   font-weight: 700;
-  margin-bottom: 20px;
 }
 
 .form-control,
 .form-select {
-  width: 100%;
   min-height: 43px;
   border-radius: 7px;
 }
 
 textarea.form-control {
   min-height: 90px;
-  resize: vertical;
 }
 
 .document-row {
@@ -132,7 +119,6 @@ textarea.form-control {
   border: 1px solid #e1e7f0;
   padding: 15px;
   border-radius: 8px;
-  margin-bottom: 12px;
 }
 
 .document-display {
@@ -150,7 +136,6 @@ textarea.form-control {
 
 .btn {
   border-radius: 7px;
-  transition: all 0.2s ease;
 }
 
 .btn-primary {
@@ -163,22 +148,17 @@ textarea.form-control {
   border-color: #0e3065;
 }
 
-button,
-.btn {
-  cursor: pointer;
-}
-
 /* =========================================
    CUSTOMER DASHBOARD
 ========================================= */
 
 .stat-card {
-  height: 100%;
-  padding: 22px;
-  background: #ffffff;
+  background: #fff;
+  padding: 25px;
   border-radius: 10px;
   border-left: 4px solid #17458a;
   box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+  height: 100%;
 }
 
 .stat-card h6 {
@@ -188,14 +168,13 @@ button,
 .stat-card h2 {
   color: #12346b;
   font-weight: 700;
-  margin-top: 12px;
+  margin-top: 15px;
 }
 
 .quick-actions {
   display: flex;
-  gap: 12px;
+  gap: 15px;
   flex-wrap: wrap;
-  margin-top: 15px;
 }
 
 /* =========================================
@@ -204,8 +183,8 @@ button,
 
 .application-card,
 .details-card {
-  background: #ffffff;
-  padding: 22px;
+  background: #fff;
+  padding: 25px;
   border-radius: 10px;
   box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
 }
@@ -233,22 +212,22 @@ button,
 }
 
 .status.pending {
-  background: #f6e4a8;
+  background: #fef3c7;
   color: #856404;
 }
 
 .status.under-review {
-  background: #7face7;
+  background: #dbeafe;
   color: #1e40af;
 }
 
 .status.approved {
-  background: #7feda6;
+  background: #dcfce7;
   color: #166534;
 }
 
 .status.rejected {
-  background: #f0a9a9;
+  background: #fee2e2;
   color: #991b1b;
 }
 
@@ -257,22 +236,21 @@ button,
 ========================================= */
 
 .admin-container {
-  width: 100%;
-  padding: 20px 30px;
+  padding-left: 30px;
+  padding-right: 30px;
 }
 
 .admin-stat-card {
+  background: #fff;
+  padding: 24px;
+  border-radius: 15px;
   min-height: 120px;
-  height: 100%;
-  padding: 22px;
-  background: #ffffff;
-  border-radius: 12px;
   border-left: 5px solid #1c3355;
   box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
 }
 
 .admin-stat-card p {
-  color: #2c323c;
+  color: #475569;
   margin-bottom: 10px;
 }
 
@@ -301,10 +279,13 @@ button,
   border-left-color: #2563eb;
 }
 
+/* =========================================
+   ADMIN TABLE
+========================================= */
+
 .admin-table-container {
-  width: 100%;
-  padding: 22px;
-  background: rgb(33, 33, 82);
+  background: #212152;
+  padding: 25px;
   border-radius: 10px;
   box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
 }
@@ -312,28 +293,27 @@ button,
 .admin-table-container h4 {
   color: #d9e3f4;
   font-weight: 700;
-  margin-bottom: 18px;
 }
 
-/* =========================================
-   TABLES
-========================================= */
+.admin-table-container {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
 
 .table {
   vertical-align: middle;
   white-space: nowrap;
-  margin-bottom: 0;
 }
 
 .table thead th {
   background: #93c0f8;
   color: #12346b;
-  padding: 13px;
+  padding: 14px;
 }
 
 .table td {
-  padding: 12px;
-  color: #000000;
+  padding: 13px;
+  color: #000;
   background: #c7daf7;
 }
 
@@ -347,7 +327,7 @@ button,
 
 .history-item {
   border-left: 3px solid #17458a;
-  padding: 10px 15px;
+  padding: 8px 15px;
   margin-bottom: 12px;
   background: #f7f9fc;
   border-radius: 4px;
@@ -362,40 +342,28 @@ button,
 }
 
 /* =========================================
-   TABLET RESPONSIVE DESIGN
+   TABLET RESPONSIVE
    769px - 1024px
 ========================================= */
 
-@media screen and (max-width: 1024px) {
+@media (max-width: 1024px) {
 
   .admin-container {
-    padding: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
   }
 
+  .stat-card,
   .admin-stat-card {
-    min-width: 0;
-    padding: 18px;
-  }
-
-  .stat-card {
     padding: 18px;
   }
 
   .form-container {
-    max-width: 92%;
-  }
-
-  .auth-card {
-    max-width: 480px;
+    max-width: 95%;
   }
 
   .admin-table-container {
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-  }
-
-  .table {
-    min-width: 650px;
+    padding: 18px;
   }
 
   .details-card {
@@ -404,11 +372,11 @@ button,
 }
 
 /* =========================================
-   MOBILE AND SMALL TABLET
+   MOBILE RESPONSIVE
    481px - 768px
 ========================================= */
 
-@media screen and (max-width: 768px) {
+@media (max-width: 768px) {
 
   body {
     font-size: 14px;
@@ -417,18 +385,17 @@ button,
   /* Navbar */
 
   .navbar {
-    min-height: 58px;
-    padding: 8px 12px !important;
+    min-height: 55px;
+    padding: 7px 12px;
   }
 
   .navbar-brand {
-    font-size: 20px;
+    font-size: 19px;
   }
 
   .navbar-nav {
-    align-items: flex-start;
     gap: 4px;
-    padding: 8px 0;
+    padding: 5px 0;
   }
 
   .navbar-nav .nav-link {
@@ -438,14 +405,17 @@ button,
   /* Authentication */
 
   .auth-wrapper {
-    min-height: calc(100vh - 58px);
-    padding: 18px 12px;
+    min-height: calc(100vh - 55px);
+    padding: 15px 10px;
   }
 
   .auth-card {
-    width: 100%;
-    max-width: 440px;
-    padding: 25px 20px;
+    max-width: 430px;
+    padding: 22px 18px;
+  }
+
+  .auth-card p {
+    margin-bottom: 15px;
   }
 
   /* Forms */
@@ -453,45 +423,40 @@ button,
   .form-container {
     width: 100%;
     max-width: 100%;
-    margin: 10px auto;
-    padding: 20px 16px;
+    padding: 18px 14px;
+    margin: 0;
   }
 
   .form-control,
   .form-select {
-    min-height: 44px;
     width: 100%;
+    min-height: 42px;
     font-size: 16px;
   }
 
   .document-row {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    padding: 12px;
+    padding: 10px;
   }
 
   /* Customer dashboard */
 
   .stat-card {
-    width: 100%;
-    padding: 18px;
-    margin-bottom: 12px;
+    padding: 16px;
+    margin-bottom: 10px;
+  }
+
+  .stat-card h2 {
+    margin-top: 8px;
   }
 
   .quick-actions {
-    gap: 10px;
-  }
-
-  .quick-actions .btn {
-    width: 100%;
+    gap: 8px;
   }
 
   .application-card,
   .details-card {
-    width: 100%;
-    padding: 18px;
-    margin-bottom: 12px;
+    padding: 16px;
+    margin-bottom: 10px;
   }
 
   /* Admin dashboard */
@@ -501,42 +466,48 @@ button,
   }
 
   .admin-stat-card {
-    width: 100%;
-    min-height: 100px;
-    padding: 17px;
+    min-height: auto;
+    padding: 15px;
     margin-bottom: 10px;
   }
 
+  .admin-stat-card h2 {
+    margin-bottom: 0;
+  }
+
   .admin-table-container {
-    width: 100%;
-    padding: 14px;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
+    padding: 12px;
+    border-radius: 8px;
   }
 
   .table {
-    min-width: 650px;
+    min-width: 620px;
     font-size: 13px;
   }
 
-  /* Documents and history */
+  .table thead th,
+  .table td {
+    padding: 10px;
+  }
+
+  /* History and documents */
+
+  .history-item {
+    padding: 10px;
+    margin-bottom: 8px;
+  }
 
   .document-display {
     flex-direction: column;
     align-items: flex-start;
-    gap: 8px;
-    padding: 10px;
-  }
-
-  .history-item {
-    padding: 12px;
-    margin-bottom: 10px;
+    gap: 7px;
+    padding: 9px;
   }
 
   /* Buttons */
 
   .btn {
-    min-height: 42px;
+    min-height: 40px;
   }
 
   /* Headings */
@@ -555,20 +526,21 @@ button,
 }
 
 /* =========================================
-   SMARTPHONE RESPONSIVE DESIGN
-   480px AND BELOW
+   SMALL SMARTPHONES
+   480px and below
 ========================================= */
 
-@media screen and (max-width: 480px) {
+@media (max-width: 480px) {
 
   body {
-    font-size: 13px;
+    font-size: 14px;
   }
 
   /* Navbar */
 
   .navbar {
-    padding: 7px 10px !important;
+    min-height: 50px;
+    padding: 6px 10px;
   }
 
   .navbar-brand {
@@ -576,75 +548,67 @@ button,
   }
 
   .navbar-nav {
-    gap: 2px;
+    padding: 3px 0;
   }
 
   /* Authentication */
 
   .auth-wrapper {
-    padding: 12px 10px;
+    padding: 10px;
   }
 
   .auth-card {
-    padding: 20px 15px;
-    border-radius: 10px;
+    padding: 18px 14px;
+    border-radius: 9px;
   }
 
   .auth-card h2 {
     font-size: 21px;
   }
 
-  .auth-card p {
-    margin-bottom: 16px;
-  }
-
   /* Forms */
 
   .form-container {
-    padding: 15px 12px;
-    margin: 8px auto;
-    border-radius: 10px;
+    padding: 13px 10px;
+    border-radius: 9px;
   }
 
   .form-container h2 {
     font-size: 20px;
-    margin-bottom: 15px;
+  }
+
+  .form-container label {
+    margin-bottom: 5px;
   }
 
   .form-control,
   .form-select {
-    font-size: 16px;
     padding: 9px 10px;
   }
 
   textarea.form-control {
-    min-height: 80px;
+    min-height: 75px;
   }
 
   .document-row {
-    padding: 10px;
-    gap: 8px;
+    padding: 9px;
   }
 
   /* Customer dashboard */
 
-  .stat-card,
-  .admin-stat-card {
-    padding: 14px;
-    border-radius: 9px;
-    margin-bottom: 10px;
+  .stat-card {
+    padding: 13px;
+    border-radius: 8px;
+    margin-bottom: 8px;
   }
 
-  .stat-card h2,
-  .admin-stat-card h2 {
-    font-size: 22px;
-    margin-top: 8px;
+  .stat-card h2 {
+    font-size: 21px;
   }
 
   .quick-actions {
     flex-direction: column;
-    gap: 8px;
-    margin-top: 10px;
+    gap: 7px;
   }
 
   .quick-actions .btn {
@@ -654,33 +618,38 @@ button,
 
   .application-card,
   .details-card {
-    padding: 14px;
-    border-radius: 9px;
-    margin-bottom: 10px;
-  }
-
-  .application-card h4 {
-    font-size: 19px;
+    padding: 13px;
+    border-radius: 8px;
   }
 
   /* Admin dashboard */
 
   .admin-container {
-    padding: 8px 10px;
+    padding: 8px;
+  }
+
+  .admin-stat-card {
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+  }
+
+  .admin-stat-card h2 {
+    font-size: 21px;
+  }
+
+  .admin-stat-card p {
+    margin-bottom: 5px;
   }
 
   .admin-table-container {
-    padding: 10px;
+    padding: 9px;
     margin: 0;
-    border-radius: 8px;
   }
 
   .admin-table-container h4 {
     font-size: 17px;
-    margin-bottom: 12px;
   }
-
-  /* Tables */
 
   .table {
     min-width: 600px;
@@ -689,39 +658,36 @@ button,
 
   .table thead th,
   .table td {
-    padding: 9px;
+    padding: 8px;
   }
 
   /* History */
 
   .history-item {
-    padding: 10px;
-    margin-bottom: 8px;
+    padding: 9px;
+    margin-bottom: 7px;
   }
 
   /* Documents */
 
   .document-display {
-    padding: 9px;
-    overflow-wrap: anywhere;
-  }
-
-  /* Status */
-
-  .status {
-    padding: 5px 9px;
-    font-size: 12px;
-    max-width: 100%;
+    padding: 8px;
+    gap: 5px;
     overflow-wrap: anywhere;
   }
 
   /* Buttons */
 
   .btn {
-    width: 100%;
-    min-height: 40px;
-    margin-bottom: 6px;
+    min-height: 38px;
     font-size: 14px;
+  }
+
+  /* Status */
+
+  .status {
+    font-size: 12px;
+    padding: 4px 8px;
   }
 
   /* Headings */
@@ -744,51 +710,5 @@ button,
 
   h5 {
     font-size: 15px;
-  }
-}
-
-/* =========================================
-   EXTRA SMALL SMARTPHONES
-   360px AND BELOW
-========================================= */
-
-@media screen and (max-width: 360px) {
-
-  .navbar-brand {
-    font-size: 15px;
-  }
-
-  .auth-card {
-    padding: 17px 12px;
-  }
-
-  .form-container {
-    padding: 12px 9px;
-  }
-
-  .admin-container {
-    padding: 7px;
-  }
-
-  .admin-table-container {
-    padding: 8px;
-  }
-
-  .stat-card,
-  .admin-stat-card {
-    padding: 12px;
-  }
-
-  .application-card,
-  .details-card {
-    padding: 12px;
-  }
-
-  h1 {
-    font-size: 20px;
-  }
-
-  h2 {
-    font-size: 18px;
   }
 }
