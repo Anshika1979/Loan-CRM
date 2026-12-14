@@ -28,17 +28,17 @@ const Navbar = () => {
               Signup
             </Link>
 
-            <Link to="/admin/login" className="text-white text-decoration-none">
+            <Link to="/admin/login" className="btn btn-info btn-sm">
               Admin
             </Link>
           </>
         ) : user.role === "admin" ? (
           <>
-            <Link to="/admin/dashboard" className="text-white">
+            <Link to="/admin/dashboard" className="btn btn-info btn-sm">
               Dashboard
             </Link>
 
-            <Link to="/admin/customers" className="text-white">
+            <Link to="/admin/customers" className="btn btn-info btn-sm">
               Customers
             </Link>
 
