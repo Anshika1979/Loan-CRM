@@ -24,7 +24,7 @@ const CustomerDashboard = () => {
   ).length;
 
   return (
-    <div className="container py-5">
+    <div className="container page-content">
       <h2>Welcome, {user?.name}!</h2>
       <p className="text-muted">
         Manage your banking and loan applications here.
@@ -32,7 +32,7 @@ const CustomerDashboard = () => {
 
       {error && <div className="alert alert-danger">{error}</div>}
 
-      <div className="row g-3 my-4">
+      <div className="row g-3 mb-4">
         <div className="col-md-4">
           <div className="stat-card">
             <h6>Total Applications</h6>
@@ -85,7 +85,7 @@ const CustomerDashboard = () => {
                 <td>₹{loan.amount.toLocaleString("en-IN")}</td>
                 <td>{loan.duration} months</td>
                 <td>
-                  <span className={`badge bg-${loan.status.toLowerCase().replace(" ", "-")}`}>
+                  <span className={`status ${loan.status.toLowerCase().replace(" ", "-")}`}>
                     {loan.status}
                   </span>
                 </td>

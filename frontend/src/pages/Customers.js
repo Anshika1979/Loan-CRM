@@ -24,7 +24,7 @@ const Customers = () => {
   });
 
   return (
-    <div className="container-fluid py-5">
+    <div className="container page-content">
       <h2>Customer Management</h2>
       <p className="text-muted">View all registered bank customers.</p>
 

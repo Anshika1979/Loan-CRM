@@ -15,15 +15,15 @@ const CustomerHistory = () => {
   }, [id]);
 
   if (error) {
-    return <div className="container py-5 alert alert-danger">{error}</div>;
+    return <div className="container page-content alert alert-danger">{error}</div>;
   }
 
   if (!data) {
-    return <div className="container py-5">Loading customer history...</div>;
+    return <div className="container page-content">Loading customer history...</div>;
   }
 
   return (
-    <div className="container py-5">
+    <div className="container page-content">
       <h2>Customer History</h2>
 
       <div className="details-card my-4">

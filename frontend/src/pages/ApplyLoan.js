@@ -96,7 +96,7 @@ const ApplyLoan = () => {
   };
 
   return (
-    <div className="container py-5">
+    <div className="container page-content">
       <div className="form-container">
         <h2>Apply for a Loan</h2>
         <p className="text-muted">

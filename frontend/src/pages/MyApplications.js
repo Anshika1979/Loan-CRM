@@ -13,10 +13,10 @@ const MyApplications = () => {
       .finally(() => setLoading(false));
   }, []);
 
-  if (loading) return <div className="container py-5">Loading...</div>;
+  if (loading) return <div className="container page-content">Loading...</div>;
 
   return (
-    <div className="container py-5">
+    <div className="container page-content">
       <h2>My Loan Applications</h2>
       <p className="text-muted">Track all your loan requests.</p>
 

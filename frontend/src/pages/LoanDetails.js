@@ -97,14 +97,14 @@ const LoanDetails = () => {
   // Loading state
   if (!loan) {
     return (
-      <div className="container py-5">
+      <div className="container page-content">
         {error || "Loading loan details..."}
       </div>
     );
   }
 
   return (
-    <div className="container py-5">
+    <div className="container page-content">
 
       <h2>Loan Application Details</h2>
 
@@ -170,7 +170,7 @@ const LoanDetails = () => {
 
         <p>
           <strong>Current Status:</strong>{" "}
-          <span className={`badge bg-${loan.status.toLowerCase().replace(" ", "-")}`}>
+          <span className={`status ${loan.status.toLowerCase().replace(" ", "-")}`}>
             {loan.status}
           </span>
         </p>

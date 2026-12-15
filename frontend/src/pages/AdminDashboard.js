@@ -20,11 +20,11 @@ const AdminDashboard = () => {
   }, []);
 
   if (error) {
-    return <div className="container py-5 alert alert-danger">{error}</div>;
+    return <div className="container page-content alert alert-danger">{error}</div>;
   }
 
   if (!data) {
-    return <div className="container py-5">Loading dashboard...</div>;
+    return <div className="container page-content">Loading dashboard...</div>;
   }
 
   const stats = [
@@ -61,7 +61,7 @@ const AdminDashboard = () => {
   ];
 
   return (
-    <div className="container-fluid admin-container py-4">
+    <div className="container page-content">
       <div className="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2">
         <div>
           <h2>Admin Dashboard</h2>
@@ -76,7 +76,7 @@ const AdminDashboard = () => {
       <div className="row g-3">
         {stats.map((item) => (
           <div className="col-sm-6 col-lg-4" key={item.title}>
-            <div className={`admin-stat-card bg-${item.color}`}>
+            <div className={`admin-stat-card ${item.color}`}>
               <p>{item.title}</p>
               <h2>{item.value}</h2>
             </div>
@@ -113,7 +113,7 @@ const AdminDashboard = () => {
                   <td>{loan.loanType}</td>
                   <td>₹{loan.amount.toLocaleString("en-IN")}</td>
                   <td>
-                    <span className={`badge bg-${loan.status.toLowerCase().replace(" ", "-")}`}>
+                    <span className={`status ${loan.status.toLowerCase().replace(" ", "-")}`}>
                       {loan.status}
                     </span>
                   </td>
