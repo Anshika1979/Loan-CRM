@@ -44,17 +44,17 @@ const Navbar = () => {
                   Signup
                 </Link>
 
-                <Link to="/admin/login" className="btn btn-info btn-sm">
+                <Link to="/admin/login" className="nav-link text-white">
                   Admin
                 </Link>
               </>
             ) : user.role === "admin" ? (
               <>
-                <Link to="/admin/dashboard" className="btn btn-info btn-sm">
+                <Link to="/admin/dashboard" className="nav-link text-white">
                   Dashboard
                 </Link>
 
-                <Link to="/admin/customers" className="btn btn-info btn-sm">
+                <Link to="/admin/customers" className="nav-link text-white">
                   Customers
                 </Link>
 
@@ -64,19 +64,19 @@ const Navbar = () => {
               </>
             ) : (
               <>
-                <Link to="/dashboard" className="text-white">
+                <Link to="/dashboard" className="nav-link text-white">
                   Dashboard
                 </Link>
 
-                <Link to="/apply-loan" className="text-white">
+                <Link to="/apply-loan" className="nav-link text-white">
                   Apply Loan
                 </Link>
 
-                <Link to="/my-applications" className="text-white">
+                <Link to="/my-applications" className="nav-link text-white">
                   My Applications
                 </Link>
 
-                <span className="text-white">
+                <span className="navbar-user text-white">
                   {user.name}
                 </span>
 
